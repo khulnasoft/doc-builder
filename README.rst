@@ -41,58 +41,58 @@ neural memory, pre-trained models + implementations, and builder tools with trai
 .. raw:: html
 
     <div style="display: block;">
-        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/mech">
-            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_mech.png">
+        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/mech">
+            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_mech.png">
         </a>
-        <img width="7%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/vision">
-            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_vision.png">
+        <img width="7%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/vision">
+            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_vision.png">
         </a>
-        <img width="7%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/robot">
-            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_robot.png">
+        <img width="7%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/robot">
+            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_robot.png">
         </a>
-        <img width="7%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/gym">
-            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_gym.png">
+        <img width="7%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/gym">
+            <img width="15%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/startai_gym.png">
         </a>
 
         <br clear="all" />
 
-        <img width="10%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <img width="10%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
         <a href="https://pypi.org/project/startai-mech">
             <img width="13%" style="float: left;" src="https://badge.fury.io/py/startai-mech.svg">
         </a>
-        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
         <a href="https://pypi.org/project/startai-vision">
             <img width="13%" style="float: left;" src="https://badge.fury.io/py/startai-vision.svg">
         </a>
-        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
         <a href="https://pypi.org/project/startai-robot">
             <img width="13%" style="float: left;" src="https://badge.fury.io/py/startai-robot.svg">
         </a>
-        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <img width="9%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
         <a href="https://pypi.org/project/startai-gym">
             <img width="13%" style="float: left;" src="https://badge.fury.io/py/startai-gym.svg">
         </a>
 
         <br clear="all" />
 
-        <img width="12%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/mech/actions?query=workflow%3Anightly-tests">
+        <img width="12%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/mech/actions?query=workflow%3Anightly-tests">
             <img width="9%" style="float: left;" src="https://github.com/khulnasoft/mech/actions/workflows/nightly-tests.yml/badge.svg">
         </a>
-        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/vision/actions?query=workflow%3Anightly-tests">
+        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/vision/actions?query=workflow%3Anightly-tests">
             <img width="9%" style="float: left;" src="https://github.com/khulnasoft/vision/actions/workflows/nightly-tests.yml/badge.svg">
         </a>
-        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/robot/actions?query=workflow%3Anightly-tests">
+        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/robot/actions?query=workflow%3Anightly-tests">
             <img width="9%" style="float: left;" src="https://github.com/khulnasoft/robot/actions/workflows/nightly-tests.yml/badge.svg">
         </a>
-        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/gym/actions?query=workflow%3Anightly-tests">
+        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/gym/actions?query=workflow%3Anightly-tests">
             <img width="9%" style="float: left;" src="https://github.com/khulnasoft/gym/actions/workflows/nightly-tests.yml/badge.svg">
         </a>
 
@@ -144,8 +144,8 @@ neural memory, pre-trained models + implementations, and builder tools with trai
         <a href="https://github.com/khulnasoft/builder/actions?query=workflow%3Anightly-tests">
             <img width="9%" style="float: left;" src="https://github.com/khulnasoft/builder/actions/workflows/nightly-tests.yml/badge.svg">
         </a>
-        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/Khulnasoft-lab/Khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
-        <a href="https://github.com/Khulnasoft-lab/models/actions?query=workflow%3Anightly-tests">
+        <img width="13%" style="float: left;" src="https://raw.githubusercontent.com/khulnasoft-lab/khulnasoft-lab.github.io/main/img/externally_linked/logos/empty.png">
+        <a href="https://github.com/khulnasoft-lab/models/actions?query=workflow%3Anightly-tests">
             <img width="9%" style="float: left;" src="https://github.com/khulnasoft/models/actions/workflows/nightly-tests.yml/badge.svg">
         </a>
 

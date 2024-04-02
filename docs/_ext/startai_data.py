@@ -1,11 +1,11 @@
 from sphinx.application import Sphinx
 from sphinx.ext.autodoc import DataDocumenter
 
-class MlkitDataDocumenter(DataDocumenter):
+class StartaiDataDocumenter(DataDocumenter):
     """Data attributes can't have a __doc__ attribute, but Epydoc can detect the docs
     from the module code. This documenter is user to replace the module name after the
     DataDocumenter has been run."""
-    objtype = 'mlkitdata'
+    objtype = 'startaidata'
     directivetype = DataDocumenter.objtype
     priority = DataDocumenter.priority - 10
 
@@ -14,13 +14,13 @@ class MlkitDataDocumenter(DataDocumenter):
 
         for i, line in enumerate(self.directive.result):
             if line.startswith("   :module: "):
-                self.directive.result[i] = "   :module: mlkit"
+                self.directive.result[i] = "   :module: startai"
                 break
 
 
 def setup(app: Sphinx):
     app.setup_extension("sphinx.ext.autodoc")
-    app.add_autodocumenter(MlkitDataDocumenter)
+    app.add_autodocumenter(StartaiDataDocumenter)
 
     return {
         "version": "0.1",

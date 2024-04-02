@@ -53,10 +53,10 @@ def setup(app: Sphinx):
         "[discord]({{discord_link}}) in the [{{submodule}} channel]({{channel_link}})!",
         "env",
     )
-    app.add_config_value("discord_link", "https://discord.gg/58KbV5w2", "env")
+    app.add_config_value("discord_link", "https://discord.gg/ZVQdvbzNQJ", "env")
     app.add_config_value(
         "channel_link",
-        "https://discord.com/channels/#/{{channel_id}}",
+        "https://discord.com/channels/799879767196958751/{{channel_id}}",
         "env",
     )
     app.add_config_value("discussion_channel_map", {}, "env")

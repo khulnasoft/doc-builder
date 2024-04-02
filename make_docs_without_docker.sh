@@ -129,7 +129,7 @@ if [ $cleanup = true ]; then
   cp -r $1/docs/ $1/docs.old/ || exit 1
 fi
 
-# syncing ivy folder with the doc-builder folder
+# syncing startai folder with the doc-builder folder
 rsync -rav docs/ $1/docs/ || error_exit $1
 
 sphinx-build -b html $build_args $1/docs $1/docs/build || error_exit $1

@@ -20,11 +20,11 @@ sys.path.insert(0, os.path.abspath(".."))
 # -- Project information -----------------------------------------------------
 
 project = "Startai"
-copyright = "2020-2023, KhulnaSoft"
-author = "KhulnaSoft"
+copyright = "2020-2023, Khulnasoft"
+author = "Khulnasoft"
 
 # The full version, including alpha/beta/rc tags
-release = os.getenv("STARTAI_VERSION") or "dev"
+release = os.getenv("IVY_VERSION") or "dev"
 
 
 # -- General configuration ---------------------------------------------------

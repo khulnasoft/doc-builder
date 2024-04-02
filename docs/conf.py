@@ -19,12 +19,12 @@ sys.path.insert(0, os.path.abspath(".."))
 
 # -- Project information -----------------------------------------------------
 
-project = "Mlkit"
-copyright = "2023, Mlkit Team"
-author = "Mlkit Team"
+project = "Startai"
+copyright = "2020-2023, KhulnaSoft"
+author = "KhulnaSoft"
 
 # The full version, including alpha/beta/rc tags
-release = os.getenv("MLKIT_VERSION") or "dev"
+release = os.getenv("STARTAI_VERSION") or "dev"
 
 
 # -- General configuration ---------------------------------------------------
@@ -44,10 +44,11 @@ extensions = [
     "sphinx_copybutton",
     "sphinx_design",
     "myst_parser",
+    "nbsphinx",
     "docs._ext.custom_autosummary",
     "docs._ext.discussion_linker",
     "docs._ext.skippable_function",
-    "docs._ext.mlkit_data",
+    "docs._ext.startai_data",
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -74,25 +75,28 @@ html_js_files = [
 ]
 
 html_theme_options = {
-    "navbar_center": ["nav-bar-middle"],
     "navbar_end": ["version-switcher", "theme-switcher", "navbar-icon-links"],
+    "navbar_persistent": ["search-button"],
     "header_links_before_dropdown": 100,
     "secondary_sidebar_items": ["page-toc"],
     "logo": {
-        "image_light": "https://github.com/khulnasoft/khulnasoft.github.io/blob/main/img/externally_linked/mlkit_logo_new.svg?raw=true",  # noqa: E501
-        "image_dark": "https://github.com/khulnasoft/khulnasoft.github.io/blob/main/img/externally_linked/mlkit_logo_new_dark.svg?raw=true",  # noqa: E501
+        "image_light": "https://uploads-ssl.webflow.com/643fb31f2ef62cf324fab8ca/65423c2ce1f61fda416b592c_logo_khulnasoft.svg",  # noqa: E501
+        "image_dark": "https://assets-global.website-files.com/643fb31f2ef62cf324fab8ca/6546745c0b48a47df4098dec_logo_khulnasoft-white.svg",  # noqa: E501
         "link": "https://khulnasoft.com",
     },
     "switcher": {"version_match": release},
+    "analytics": {
+        "google_analytics_id": "G-QP5BET66XH",
+    }
 }
 
-html_sidebars = {"**": ["custom-toc-tree", "mlkit-libraries"]}
+html_sidebars = {"**": ["custom-toc-tree", "startai-libraries"]}
 
-html_title = "Mlkit Documentation"
+html_title = "Startai Documentation"
 
 html_favicon = (
     "https://github.com/khulnasoft/khulnasoft.github.io"
-    + "/blob/main/img/externally_linked/mlkit_logo_only.png?raw=true"
+    + "/blob/main/img/externally_linked/startai_logo_only.png?raw=true"
 )
 
 autodoc_member_order = "alphabetical"
@@ -136,7 +140,7 @@ typehints_fully_qualified = False
 always_document_param_types = False
 typehints_document_rtype = True
 typehints_use_rtype = True
-typehints_defaults = "braces-after"
+typehints_defaults = "comma"
 simplify_optional_unions = False
 typehints_formatter = None
 
@@ -144,6 +148,10 @@ copybutton_prompt_text = ">>> "
 # By default .gp is also excluded, which is the prompt class of sphinx, we want to
 # include it for copybutton_prompt_text to find
 copybutton_exclude = ".linenos"
+
+# Disable requirejs because it conflicts with kapa.ai
+# https://github.com/spatialaudio/nbsphinx/issues/409
+nbsphinx_requirejs_path = ""
 
 # Import an overriding config file
 try:
